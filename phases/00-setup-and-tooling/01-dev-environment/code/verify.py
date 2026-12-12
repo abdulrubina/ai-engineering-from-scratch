@@ -283,7 +283,7 @@ def main() -> int:
     total = len(route.required)
     print(f"\nResult: {passed}/{total} required checks passed")
     if passed == total:
-        print(f"Ready to start {route.label}.")
+        print(f"Ready to start Abdul ???.")
         print(f"Next: {route.next_command}\n")
         return 0
 
