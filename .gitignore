@@ -3,6 +3,7 @@ __pycache__/
 !phases/13-tools-and-protocols/43-bytecode-and-managed-formats/code/fixtures/python/*.pyc
 *$py.class
 *.so
+*.pt
 .Python
 env/
 venv/
